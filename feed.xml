@@ -6,8 +6,14 @@
     <atom:link href="https://regulirovka-okna.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>uk</language>
     <copyright>© 2026 РемВікно</copyright>
-    <description><![CDATA[<p>Короткі практичні випуски про ремонт і обслуговування пластикових вікон: регулювання, ущільнювач, фурнітура, протікання.</p><p>Подкаст компанії <a href="https://regulirovka-okna.kiev.ua/ua">РемВікно</a> — ремонт і регулювання вікон у Києві з 2010 року. Сайт: <a href="https://regulirovka-okna.kiev.ua/ua">regulirovka-okna.kiev.ua</a></p>]]></description>
-    <itunes:summary><![CDATA[<p>Короткі практичні випуски про ремонт і обслуговування пластикових вікон: регулювання, ущільнювач, фурнітура, протікання.</p><p>Подкаст компанії <a href="https://regulirovka-okna.kiev.ua/ua">РемВікно</a> — ремонт і регулювання вікон у Києві з 2010 року. Сайт: <a href="https://regulirovka-okna.kiev.ua/ua">regulirovka-okna.kiev.ua</a></p>]]></itunes:summary>
+    <description><![CDATA[Короткі практичні випуски про ремонт і обслуговування пластикових вікон: регулювання, ущільнювач, фурнітура, протікання.
+
+Подкаст компанії РемВікно, ремонт і регулювання вікон у Києві з 2010 року.
+Сайт: https://regulirovka-okna.kiev.ua/ua]]></description>
+    <itunes:summary><![CDATA[Короткі практичні випуски про ремонт і обслуговування пластикових вікон: регулювання, ущільнювач, фурнітура, протікання.
+
+Подкаст компанії РемВікно, ремонт і регулювання вікон у Києві з 2010 року.
+Сайт: https://regulirovka-okna.kiev.ua/ua]]></itunes:summary>
     <itunes:author>РемВікно</itunes:author>
     <itunes:owner><itunes:name>РемВікно</itunes:name><itunes:email>info@regulirovka-okna.kiev.ua</itunes:email></itunes:owner>
     <itunes:image href="https://regulirovka-okna.github.io/podcast/cover.jpg"/>
@@ -21,7 +27,11 @@
       <link>https://regulirovka-okna.kiev.ua/ua/zamena-uplotnitelya</link>
       <guid isPermaLink="false">remvikno-ep1</guid>
       <pubDate>Sat, 28 Nov 2026 09:00:00 +0200</pubDate>
-      <description><![CDATA[<p>Як зрозуміти, що ущільнювач на пластиковому вікні зносився: дує з-під стулки в зимовому режимі, гума затверділа або потріскалася, рама промерзає. Чому підкручування фурнітури не допомагає і скільки коштує заміна.</p><p><a href="https://regulirovka-okna.kiev.ua/ua/zamena-uplotnitelya">Заміна віконного ущільнювача в Києві</a> від 95 грн за метр.</p><p>Майстри <a href="https://regulirovka-okna.kiev.ua/ua">РемВікно</a> ремонтують вікна в Києві з 2010 року, виїзд по місту безкоштовний.</p>]]></description>
+      <description><![CDATA[Як зрозуміти, що ущільнювач на пластиковому вікні зносився: дує з-під стулки в зимовому режимі, гума затверділа або потріскалася, рама промерзає. Чому підкручування фурнітури не допомагає і скільки коштує заміна.
+
+Заміна віконного ущільнювача в Києві від 95 грн за метр: https://regulirovka-okna.kiev.ua/ua/zamena-uplotnitelya
+
+Майстри РемВікно ремонтують вікна в Києві з 2010 року, виїзд по місту безкоштовний: https://regulirovka-okna.kiev.ua/ua]]></description>
       <content:encoded><![CDATA[<p>Як зрозуміти, що ущільнювач на пластиковому вікні зносився: дує з-під стулки в зимовому режимі, гума затверділа або потріскалася, рама промерзає. Чому підкручування фурнітури не допомагає і скільки коштує заміна.</p><p><a href="https://regulirovka-okna.kiev.ua/ua/zamena-uplotnitelya">Заміна віконного ущільнювача в Києві</a> від 95 грн за метр.</p><p>Майстри <a href="https://regulirovka-okna.kiev.ua/ua">РемВікно</a> ремонтують вікна в Києві з 2010 року, виїзд по місту безкоштовний.</p>]]></content:encoded>
       <enclosure url="https://regulirovka-okna.github.io/podcast/ep1-ushchilnyuvach.mp3" length="1854285" type="audio/mpeg"/>
       <itunes:duration>115</itunes:duration>
@@ -35,7 +45,12 @@
       <link>https://regulirovka-okna.kiev.ua/ua/kak-razblokirovat-okno</link>
       <guid isPermaLink="false">remvikno-ep2</guid>
       <pubDate>Sun, 29 Nov 2026 09:00:00 +0200</pubDate>
-      <description><![CDATA[<p>Три причини, чому заклинює ручка пластикового вікна: спрацював блокатор помилкового відкривання, стулка вирвалася з верхньої петлі або зламався механізм. Що можна зробити самому, а коли потрібен майстер.</p><p>Покрокова інструкція: <a href="https://regulirovka-okna.kiev.ua/ua/kak-razblokirovat-okno">як розблокувати вікно</a>. Якщо механізм зламався: <a href="https://regulirovka-okna.kiev.ua/ua/zamena-furnitury">заміна фурнітури</a>.</p><p><a href="https://regulirovka-okna.kiev.ua/ua">РемВікно</a>, ремонт вікон у Києві з 2010 року.</p>]]></description>
+      <description><![CDATA[Три причини, чому заклинює ручка пластикового вікна: спрацював блокатор помилкового відкривання, стулка вирвалася з верхньої петлі або зламався механізм. Що можна зробити самому, а коли потрібен майстер.
+
+Як розблокувати вікно, покрокова інструкція: https://regulirovka-okna.kiev.ua/ua/kak-razblokirovat-okno
+Якщо механізм зламався, заміна фурнітури: https://regulirovka-okna.kiev.ua/ua/zamena-furnitury
+
+РемВікно, ремонт вікон у Києві з 2010 року: https://regulirovka-okna.kiev.ua/ua]]></description>
       <content:encoded><![CDATA[<p>Три причини, чому заклинює ручка пластикового вікна: спрацював блокатор помилкового відкривання, стулка вирвалася з верхньої петлі або зламався механізм. Що можна зробити самому, а коли потрібен майстер.</p><p>Покрокова інструкція: <a href="https://regulirovka-okna.kiev.ua/ua/kak-razblokirovat-okno">як розблокувати вікно</a>. Якщо механізм зламався: <a href="https://regulirovka-okna.kiev.ua/ua/zamena-furnitury">заміна фурнітури</a>.</p><p><a href="https://regulirovka-okna.kiev.ua/ua">РемВікно</a>, ремонт вікон у Києві з 2010 року.</p>]]></content:encoded>
       <enclosure url="https://regulirovka-okna.github.io/podcast/ep2-ruchka.mp3" length="1702148" type="audio/mpeg"/>
       <itunes:duration>105</itunes:duration>
@@ -49,7 +64,11 @@
       <link>https://regulirovka-okna.kiev.ua/ua</link>
       <guid isPermaLink="false">remvikno-ep3</guid>
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0200</pubDate>
-      <description><![CDATA[<p>Що робити з пластиковими вікнами двічі на рік: перемкнути режим зима/літо, перевірити ущільнювач, прочистити дренаж і змастити фурнітуру. Чому фурнітуру часто міняють уже через 5–7 років замість 10–15.</p><p>Регулювання вікон від 100 грн, виїзд по Києву безкоштовний: <a href="https://regulirovka-okna.kiev.ua/ua">РемВікно</a>. Детальніше: <a href="https://regulirovka-okna.kiev.ua/ua/kak-pravilno-uhazhivat-za-plastikovymi-oknami">як правильно доглядати за пластиковими вікнами</a>.</p>]]></description>
+      <description><![CDATA[Що робити з пластиковими вікнами двічі на рік: перемкнути режим зима/літо, перевірити ущільнювач, прочистити дренаж і змастити фурнітуру. Чому фурнітуру часто міняють уже через 5–7 років замість 10–15.
+
+Як правильно доглядати за пластиковими вікнами: https://regulirovka-okna.kiev.ua/ua/kak-pravilno-uhazhivat-za-plastikovymi-oknami
+
+Регулювання вікон від 100 грн, виїзд по Києву безкоштовний: https://regulirovka-okna.kiev.ua/ua]]></description>
       <content:encoded><![CDATA[<p>Що робити з пластиковими вікнами двічі на рік: перемкнути режим зима/літо, перевірити ущільнювач, прочистити дренаж і змастити фурнітуру. Чому фурнітуру часто міняють уже через 5–7 років замість 10–15.</p><p>Регулювання вікон від 100 грн, виїзд по Києву безкоштовний: <a href="https://regulirovka-okna.kiev.ua/ua">РемВікно</a>. Детальніше: <a href="https://regulirovka-okna.kiev.ua/ua/kak-pravilno-uhazhivat-za-plastikovymi-oknami">як правильно доглядати за пластиковими вікнами</a>.</p>]]></content:encoded>
       <enclosure url="https://regulirovka-okna.github.io/podcast/ep3-obsluhovuvannya.mp3" length="1456388" type="audio/mpeg"/>
       <itunes:duration>90</itunes:duration>
